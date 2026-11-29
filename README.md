@@ -10,7 +10,7 @@
 
 ## $\color{#FF6A1C}{	{About}}$
 
-$\color{#FF6A1C}{	extsf{Shiesty VR}}$ is a free open-world crime game for Meta Quest. Rob shops, steal cars, outrun the cops and pay the Crimelord, solo or with friends.
+$\color{#FF6A1C}{	{Shiesty VR}}$ is a free open-world crime game for Meta Quest. Rob shops, steal cars, outrun the cops and pay the Crimelord, solo or with friends.
 
 This repo holds the source for the [shiestyvr.com](https://shiestyvr.com) website.
 
@@ -18,4 +18,4 @@ This repo holds the source for the [shiestyvr.com](https://shiestyvr.com) websit
 
 Modding the game is supported. Feel free to mod it and make your own copies.
 
-Made by $\color{#FF6A1C}{	{Stripes}}$. $\color{#FF6A1C}{	{Open Source The World}}$
+Made by $\color{#FF6A1C}{	{Stripes}}$.
