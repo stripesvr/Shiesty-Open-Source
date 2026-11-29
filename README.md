@@ -8,14 +8,14 @@
   <img src="https://gilla-stat-tiles.wannabeweirdguy.workers.dev/repo/Shiesty-Open-Source/views.svg" alt="Views" height="68">
 </p>
 
-## $\color{#FF6A1C}{	extsf{About}}$
+## $\color{#FF6A1C}{	{About}}$
 
 $\color{#FF6A1C}{	extsf{Shiesty VR}}$ is a free open-world crime game for Meta Quest. Rob shops, steal cars, outrun the cops and pay the Crimelord, solo or with friends.
 
 This repo holds the source for the [shiestyvr.com](https://shiestyvr.com) website.
 
-## $\color{#FF6A1C}{	extsf{Modding}}$
+## $\color{#FF6A1C}{	{Modding}}$
 
 Modding the game is supported. Feel free to mod it and make your own copies.
 
-Made by $\color{#FF6A1C}{	extsf{Stripes}}$. $\color{#FF6A1C}{	extsf{Open Source The World}}$
+Made by $\color{#FF6A1C}{	{Stripes}}$. $\color{#FF6A1C}{	{Open Source The World}}$
